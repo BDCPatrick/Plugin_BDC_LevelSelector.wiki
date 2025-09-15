@@ -20,4 +20,5 @@ After that, rightlick your UProject File and "Generate Visual project Files".
 
 Open your Solution with the IDE of your choice and compile.
 
-## You will find the level Selector after starting the Editor, in the Main Toolbar (where the Play Button is located, too)
+## Where is it?
+You will find the level Selector after starting the Editor, in the Main Toolbar (where the Play Button is located, too)

@@ -1,4 +1,5 @@
 Welcome to the installation manual for the BDC_LevelSelector Plugin.
+![](Resources/Level_Selector_Preview.png)
 
 This one is pretty simple.
 

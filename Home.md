@@ -6,7 +6,7 @@ Welcome to the installation manual for the BDC_LevelSelector Plugin.
 This one is pretty simple.
 
 ## Option - A
-Clone this Repository into your Project's Plugin Folder
+Clone this Repository (`main` branch is stable) into your Project's Plugin Folder
 `Projectname/Plugins/<here>`
 using PowerShell in the Plugins Directory with:
 `git clone https://github.com/BDCPatrick/BDC_LevelSelector.git`
@@ -16,7 +16,7 @@ After that, right lick your UProject File and "Generate Visual project Files".
 Open your Solution with the IDE of your choice and compile.
 
 ## Option - B
-Download the Repository as ZIP file and extract it to your Project's Plugin Folder
+Download the Repository (`main` branch is stable) as ZIP file and extract it to your Project's Plugin Folder
 `Projectname/Plugins/<here>`
 
 After that, right lick your UProject File and "Generate Visual project Files".

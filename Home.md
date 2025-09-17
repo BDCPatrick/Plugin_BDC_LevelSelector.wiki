@@ -28,3 +28,8 @@ You will find the level Selector after starting the Editor, in the Main Toolbar 
 
 The Selector reads your Content Browser recursively.
 So it should find all your Levels in your Content Folder and all Subfolders of it, automatically.
+
+## Special Features
+* With the little Star Icon, you can mark a Level as Favorite. Favorite Levels are always placed at the Top of the List.
+* The Search Button opens the Content browser at the Level-Asset location.
+* The Tag Box allows you to select a GameplayTag to be shown beside the Level, for whatever reason you want to add one ;)

@@ -39,9 +39,9 @@ So it should find all your Levels in your Content Folder and all Subfolders of i
 ### 20.09.2025:
 * Added a Searchbar to search for Levels containing a specific string in names.
 * Added a Tag Selector to filter Levels by Tag.
-* A "X" Button beside Searchbar and Tag resets the fFilter.
+* A "X" Button beside Searchbar and Tag resets the filter.
 * The Refresh Button-Icon now no longer is stretched.
-* Bugfix: Prevented an Editor CRash on shutdown by using stable Icon.
+* Bugfix: Prevented an Editor Crash on shutdown by using stable Icon.
 
 ### 17.09.2025:
 * Added Favorite Button to make Levels favorite.

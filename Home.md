@@ -11,7 +11,7 @@ Clone this Repository (`main` branch is stable) into your Project's Plugin Folde
 using PowerShell in the Plugins Directory with:
 `git clone https://github.com/BDCPatrick/BDC_LevelSelector.git`
 
-After that, right lick your UProject File and "Generate Visual project Files".
+After that, right-click your UProject File and "Generate Visual project Files".
 
 Open your Solution with the IDE of your choice and compile.
 
@@ -19,7 +19,7 @@ Open your Solution with the IDE of your choice and compile.
 Download the Repository (`main` branch is stable) as ZIP file and extract it to your Project's Plugin Folder
 `Projectname/Plugins/<here>`
 
-After that, right lick your UProject File and "Generate Visual project Files".
+After that, right-click your UProject File and "Generate Visual project Files".
 
 Open your Solution with the IDE of your choice and compile.
 

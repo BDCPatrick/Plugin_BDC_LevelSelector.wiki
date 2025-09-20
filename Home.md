@@ -57,3 +57,6 @@ So it should find all your Levels in your Content Folder and all Subfolders of i
 
 ### 16.09.2025:
 * Initial Push to the Github Repo as official Release.
+
+# Support:
+Support on: [level-selector_support (BDC Discord)](https://discord.gg/sQmBKETDAm)

@@ -32,9 +32,9 @@ So it should find all your Levels in your Content Folder and all Subfolders of i
 ## Special Features
 * With the little Star Icon, you can mark a Level as Favorite. Favorite Levels are always placed at the Top of the List.
 * The Search Button opens the Content browser at the Level-Asset location.
-* The Tag Box allows you to select a GameplayTag to be shown beside the Level, for whatever reason you want to add one ;)
-* The C-Button is to update the List manually, if something of the automatic lookup went wrong.
-* Search by name and Filter by tag function to find your Levels easily in the List.
+* The Tag Box allows you to select a GameplayTag to be shown beside the Level. This is to not only support working in teams, but also allows filtering.
+* The Refresh-Button on the right of the Selector, is to update the List manually, if something of the automatic lookup went wrong.
+* opening the List also contains a Search by name and Filter by tag function to find your Levels easily in the List.
 
 # Recent Changes
 ### 20.09.2025:

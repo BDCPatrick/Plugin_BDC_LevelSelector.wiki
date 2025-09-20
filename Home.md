@@ -34,6 +34,7 @@ So it should find all your Levels in your Content Folder and all Subfolders of i
 * The Search Button opens the Content browser at the Level-Asset location.
 * The Tag Box allows you to select a GameplayTag to be shown beside the Level, for whatever reason you want to add one ;)
 * The C-Button is to update the List manually, if something of the automatic lookup went wrong.
+* Search by name and Filter by tag function to find your Levels easily in the List.
 
 # Recent Changes
 ### 20.09.2025:

@@ -34,3 +34,20 @@ So it should find all your Levels in your Content Folder and all Subfolders of i
 * The Search Button opens the Content browser at the Level-Asset location.
 * The Tag Box allows you to select a GameplayTag to be shown beside the Level, for whatever reason you want to add one ;)
 * The C-Button is to update the List manually, if something of the automatic lookup went wrong.
+
+# Recent Changes
+### 20.09.2025:
+* Added a Searchbar to search for Levels containing a specific string in names.
+* Added a Tag Selector to filter Levels by Tag.
+* A "X" Button beside Searchbar and Tag resets the fFilter.
+* The Refresh Button-Icon now no longer is stretched.
+* Bugfix: Prevented an Editor CRash on shutdown by using stable Icon.
+
+### 17.09.2025:
+* Added Favorite Button to make Levels favorite.
+* Favorite levels are always drawn at the Top of the List.
+* Tag Box added. Use GameplayTags to tag your levels.
+* Find Button added. Opens the Level Asset in the Content Browser
+
+### 16.09.2025:
+* Initial Push to the Github Repo as official Release.

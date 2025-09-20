@@ -1,10 +1,15 @@
-Welcome to the installation manual for the BDC_LevelSelector Plugin.
+Welcome to the little Doc for the BDC_LevelSelector Plugin.
 ***
 
 ![](https://github.com/BDCPatrick/BDC_LevelSelector/blob/main/Resources/Thumb.png?raw=true)    ![](https://github.com/BDCPatrick/BDC_LevelSelector/blob/main/Resources/Level_Selector_Preview.png?raw=true)
 ***
-This one is pretty simple.
+this is just a small Plugin, adding a Combobox to the Toolbar of the Unreal Editor.
+This Combobox gets automatically (and recursively) filled with all Level Assets of your Content Folder.
 
+Selecting a Level there, changes the Editor Level, too.
+So no crawling through your Content Folders, to find the Level of desire.
+
+# How to Install?
 ## Option - A
 Clone this Repository (`main` branch is stable) into your Project's Plugin Folder
 `Projectname/Plugins/<here>`

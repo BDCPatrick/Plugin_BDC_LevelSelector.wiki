@@ -42,6 +42,9 @@ So it should find all your Levels in your Content Folder and all Subfolders of i
 * opening the List also contains a Search by name and Filter by tag function to find your Levels easily in the List.
 
 # Recent Changes
+### 22.09.2025:
+* Updated SaveToProjectDefaultConfig to only update the settings and not override them
+
 ### 20.09.2025:
 * Added a Searchbar to search for Levels containing a specific string in names.
 * Added a Tag Selector to filter Levels by Tag.

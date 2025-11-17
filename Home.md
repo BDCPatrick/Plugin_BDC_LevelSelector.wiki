@@ -24,6 +24,10 @@ Open your Solution with the IDE of your choice and compile.
 Download the Repository (`main` branch is stable) as ZIP file and extract it to your Project's Plugin Folder
 `Projectname/Plugins/<here>`
 
+After that, right-click your UProject File and "Generate Visual project Files".
+
+Open your Solution with the IDE of your choice and compile.
+
 ## No C++
 You can download the Binary build from the [Releases page](https://github.com/BDCPatrick/BDC_LevelSelector/releases) and extract it into your Project's Plugins Folder.<br>After that, you can find the Plugin in the Plugins manager of your project, to enable it.
 
@@ -31,10 +35,6 @@ You can download the Binary build from the [Releases page](https://github.com/BD
 You can support my Work by buying the Plugin from [Fab.com](https://www.fab.com/listings/2f5abf03-71f5-444f-82cf-ffbfe1ebbb86).
 You then can download the Plugin through your Fab library.
 The Library Version is the same as the latest of the [Releases page](https://github.com/BDCPatrick/BDC_LevelSelector/releases).
-
-After that, right-click your UProject File and "Generate Visual project Files".
-
-Open your Solution with the IDE of your choice and compile.
 
 ## Where is it?
 You will find the level Selector after starting the Editor, in the Main Toolbar (where the Play Button is located, too)

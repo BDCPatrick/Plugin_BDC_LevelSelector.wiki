@@ -42,6 +42,14 @@ You will find the level Selector after starting the Editor, in the Main Toolbar 
 The Selector reads your Content Browser recursively.
 So it should find all your Levels in your Content Folder and all Subfolders of it, automatically.
 
+## Camera favorites
+[Image_CameraFavorites]<br>
+The Camera favorites is new in version `1.1`.<br>
+It adds an overlay to the Top-right corner of the Level Editor Viewport.<br>Here, you can enter a Name of the favorite, and hit the "+"-Button to add the current Camera View of the Viewport (Location and Rotation) to the List.<br>
+At the right of the "+"-Button, you can find the List of all Favorites, stored to the current opened level.<br>
+By clicking an Item in this List, the Viewport-Camera jumps to the stored Location and Rotation.<br>
+If in the way, you can also collapse/expand the Overlay to get even smaller in the Top-Right corner.
+
 ## Special Features
 * With the little Star Icon, you can mark a Level as Favorite. Favorite Levels are always placed at the Top of the List.
 * The Search Button opens the Content browser at the Level-Asset location.

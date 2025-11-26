@@ -43,7 +43,8 @@ The Selector reads your Content Browser recursively.
 So it should find all your Levels in your Content Folder and all Subfolders of it, automatically.
 
 ## Camera favorites
-[Image_CameraFavorites]<br>
+![Image_CameraFavorites](https://github.com/BDCPatrick/BDC_LevelSelector/blob/main/Resources/LevelSelector_CameraFav_1.png?raw=true)<br>
+![Image_CameraFavorites](https://github.com/BDCPatrick/BDC_LevelSelector/blob/main/Resources/LevelSelector_CameraFav_2.png?raw=true)![Image_CameraFavorites](https://github.com/BDCPatrick/BDC_LevelSelector/blob/main/Resources/LevelSelector_CameraFav_3.png?raw=true)<br>
 The Camera favorites is new in version `1.1`.<br>
 It adds an overlay to the Top-right corner of the Level Editor Viewport.<br>Here, you can enter a Name of the favorite, and hit the "+"-Button to add the current Camera View of the Viewport (Location and Rotation) to the List.<br>
 At the right of the "+"-Button, you can find the List of all Favorites, stored to the current opened level.<br>

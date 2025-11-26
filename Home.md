@@ -58,6 +58,9 @@ If in the way, you can also collapse/expand the Overlay to get even smaller in t
 * opening the List also contains a Search by name and Filter by tag function to find your Levels easily in the List.
 
 # Recent Changes
+### 26.11.2025:
+* Added Camera favorites Overlay
+
 ### 22.09.2025:
 * Updated SaveToProjectDefaultConfig to only update the settings and not override them
 
